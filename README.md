@@ -460,6 +460,7 @@ leetcodeanswer
 | [2833-furthest-point-from-origin](https://github.com/Madhumitha1124/Leetcode/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/Madhumitha1124/Leetcode/tree/main/3083-existence-of-a-substring-in-a-string-and-its-reverse/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Madhumitha1124/Leetcode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
+| [3110-score-of-a-string](https://github.com/Madhumitha1124/Leetcode/tree/main/3110-score-of-a-string/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Madhumitha1124/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
