@@ -475,6 +475,7 @@ leetcodeanswer
 | [3884-first-matching-character-from-both-ends](https://github.com/Madhumitha1124/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/Madhumitha1124/Leetcode/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Madhumitha1124/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Madhumitha1124/Leetcode/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -548,6 +549,7 @@ leetcodeanswer
 | [3345-smallest-divisible-digit-product-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Madhumitha1124/Leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3954-sum-of-compatible-numbers-in-range-i/) | Easy |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Madhumitha1124/Leetcode/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -700,6 +702,7 @@ leetcodeanswer
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Madhumitha1124/Leetcode/tree/main/1984-minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Madhumitha1124/Leetcode/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Madhumitha1124/Leetcode/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Madhumitha1124/Leetcode/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
