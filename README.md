@@ -328,6 +328,7 @@ leetcodeanswer
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Madhumitha1124/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Madhumitha1124/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3813-vowel-consonant-score](https://github.com/Madhumitha1124/Leetcode/tree/main/3813-vowel-consonant-score/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Madhumitha1124/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -375,6 +376,7 @@ leetcodeanswer
 | [3871-count-commas-in-range-ii](https://github.com/Madhumitha1124/Leetcode/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Madhumitha1124/Leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Madhumitha1124/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -473,6 +475,7 @@ leetcodeanswer
 | [3856-trim-trailing-vowels](https://github.com/Madhumitha1124/Leetcode/tree/main/3856-trim-trailing-vowels/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Madhumitha1124/Leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Madhumitha1124/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Madhumitha1124/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/Madhumitha1124/Leetcode/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Madhumitha1124/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Madhumitha1124/Leetcode/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
