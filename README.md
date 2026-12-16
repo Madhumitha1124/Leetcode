@@ -478,6 +478,7 @@ leetcodeanswer
 | [3894-traffic-signal-color](https://github.com/Madhumitha1124/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/Madhumitha1124/Leetcode/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Madhumitha1124/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/Madhumitha1124/Leetcode/tree/main/4030-check-ascii-palindromic/) | Easy |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Madhumitha1124/Leetcode/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -524,6 +525,7 @@ leetcodeanswer
 | [1684-count-the-number-of-consistent-strings](https://github.com/Madhumitha1124/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1994-the-number-of-good-subsets](https://github.com/Madhumitha1124/Leetcode/tree/main/1994-the-number-of-good-subsets/) | Hard |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3954-sum-of-compatible-numbers-in-range-i/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/Madhumitha1124/Leetcode/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -605,6 +607,7 @@ leetcodeanswer
 | [2161-partition-array-according-to-given-pivot](https://github.com/Madhumitha1124/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Madhumitha1124/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Madhumitha1124/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/Madhumitha1124/Leetcode/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
