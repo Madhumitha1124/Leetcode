@@ -248,6 +248,7 @@ leetcodeanswer
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Madhumitha1124/Leetcode/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Madhumitha1124/Leetcode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Madhumitha1124/Leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madhumitha1124/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/Madhumitha1124/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Sorting
@@ -283,6 +284,7 @@ leetcodeanswer
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Madhumitha1124/Leetcode/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3024-type-of-triangle](https://github.com/Madhumitha1124/Leetcode/tree/main/3024-type-of-triangle/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madhumitha1124/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/Madhumitha1124/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Madhumitha1124/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Counting Sort
@@ -311,6 +313,7 @@ leetcodeanswer
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Madhumitha1124/Leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madhumitha1124/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
@@ -489,6 +492,7 @@ leetcodeanswer
 | [3498-reverse-degree-of-a-string](https://github.com/Madhumitha1124/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Madhumitha1124/Leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madhumitha1124/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3813-vowel-consonant-score](https://github.com/Madhumitha1124/Leetcode/tree/main/3813-vowel-consonant-score/) | Easy |
 | [3856-trim-trailing-vowels](https://github.com/Madhumitha1124/Leetcode/tree/main/3856-trim-trailing-vowels/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Madhumitha1124/Leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
@@ -749,6 +753,7 @@ leetcodeanswer
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Madhumitha1124/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Madhumitha1124/Leetcode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Madhumitha1124/Leetcode/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madhumitha1124/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Madhumitha1124/Leetcode/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
