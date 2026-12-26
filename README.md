@@ -187,6 +187,7 @@ leetcodeanswer
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Madhumitha1124/Leetcode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3731-find-missing-elements](https://github.com/Madhumitha1124/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Madhumitha1124/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Madhumitha1124/Leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -253,6 +254,7 @@ leetcodeanswer
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madhumitha1124/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/Madhumitha1124/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Madhumitha1124/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -289,6 +291,7 @@ leetcodeanswer
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Madhumitha1124/Leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Madhumitha1124/Leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3731-find-missing-elements](https://github.com/Madhumitha1124/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Madhumitha1124/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Madhumitha1124/Leetcode/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -349,6 +352,7 @@ leetcodeanswer
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Madhumitha1124/Leetcode/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/Madhumitha1124/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3813-vowel-consonant-score](https://github.com/Madhumitha1124/Leetcode/tree/main/3813-vowel-consonant-score/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Madhumitha1124/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Madhumitha1124/Leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Math
 | Problem Name | Difficulty |
